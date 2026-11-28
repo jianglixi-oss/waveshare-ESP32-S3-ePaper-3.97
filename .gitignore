@@ -1,0 +1,26 @@
+# ESP-IDF Build Artifacts
+build/
+sdkconfig.old
+
+# OS & Python Temp
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+
+# Private device data and local environments
+.env
+.env.*
+*.pem
+*.key
+*.log
+node_modules/
+.venv/
+voice-todos.jsonl
+voice-todo-status.jsonl
+cloud-todos-cache.json
+namecard.bin
+namecard-qr.bin
+inksprout-config*.json
+rec/
+

@@ -1,0 +1,8 @@
+
+menu "InkSprout personal modules"
+config INKSPROUT_HERMES_TODO
+    bool "Personal Hermes HTTP todo adapter"
+    default n
+    help
+        Personal NAS adapter only. Excluded from the standard build.
+endmenu
