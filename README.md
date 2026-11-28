@@ -2,6 +2,18 @@
 
 面向 Waveshare ESP32-S3-ePaper-3.97（800×480）的独立固件：小智语音、录音、本地待办、书籍阅读及待机名片。
 
+## 界面展示
+
+以下两张为界面设计预览，非实机照片；具体布局和功能以当前固件为准。
+
+![待机名片、待办、录音和阅读界面设计预览](docs/images/interface-concept.png)
+
+![小智语音对话界面设计预览](docs/images/xiaozhi-concept.png)
+
+下图为连接实际设备后截取的 Web 管理页面，已避开设备标识与个人信息。
+
+![设备 Web 管理页面：音量、显示方向和配置备份](docs/images/web-device-settings.png)
+
 ## 当前功能
 
 - 小智 WSS + Opus 连续对话、后台预连接、分任务采集/网络/播放。
